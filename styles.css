@@ -1,0 +1,100 @@
+/* ...existing code... */
+
+:root{
+  --bg: #f3f4f5;
+  --card-bg: #ffffff;
+  --accent: #1689ff;
+  --muted: #6b6b6b;
+  --input-border: #dcdcdc;
+}
+
+/* reset rápido */
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: radial-gradient(circle at center, rgba(0,0,0,0.02), transparent 40%), var(--bg);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:32px;
+}
+
+/* wrapper central */
+.form-wrap{
+  width:380px;
+  max-width:95%;
+  margin:auto;
+}
+
+/* card */
+.card{
+  width:100%;
+  background:var(--card-bg);
+  border-radius:8px;
+  padding:22px 20px;
+  box-shadow: 0 10px 30px rgba(20,20,20,0.06), 0 2px 6px rgba(20,20,20,0.04);
+  border:1px solid rgba(0,0,0,0.04);
+}
+
+/* título */
+.card h2{
+  margin:0 0 14px;
+  font-size:18px;
+  text-align:center;
+  color:#222;
+  font-weight:700;
+}
+
+/* grupos de campo */
+.form-group{margin-bottom:10px}
+.form-group label{
+  display:block;
+  font-size:13px;
+  font-weight:700;
+  color:#222;
+  margin-bottom:6px;
+}
+.form-group input[type="text"],
+.form-group input[type="number"],
+.form-group input[type="tel"]{
+  width:100%;
+  padding:8px 10px;
+  font-size:14px;
+  border:1px solid var(--input-border);
+  border-radius:4px;
+  background:#fff;
+  transition:box-shadow .12s, border-color .12s;
+}
+
+/* foco */
+.form-group input:focus{
+  outline:none;
+  border-color:var(--accent);
+  box-shadow:0 0 0 6px rgba(22,137,255,0.08);
+}
+
+/* botão */
+.btn{
+  display:block;
+  width:100%;
+  padding:9px 12px;
+  margin-top:6px;
+  border-radius:6px;
+  border:0;
+  color:#fff;
+  background:linear-gradient(#1690ff,#0078e6);
+  font-weight:600;
+  cursor:pointer;
+  box-shadow:0 2px 0 rgba(0,0,0,0.06);
+}
+.btn:hover{filter:brightness(.98)}
+
+/* responsividade */
+@media (max-width:420px){
+  .form-wrap{padding:0 12px}
+  .card{padding:18px}
+  .card h2{font-size:16px}
+}
+
+/* ...existing code... */
